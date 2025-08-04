@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron=Rubik:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/YOUR_KIT_HERE.js" crossorigin="anonymous"></script>
+    <!-- Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+  <!-- Link to your CSS -->
+  <link rel="stylesheet" href="FinalStyle.css" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .section {
+      padding: 100px 9%;
+      background: #1f242d;
+      color: #fff;
+      min-height: 100vh;
+      border-top: 1px solid #333;
+    }
+    .section h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+    .section p, .section ul {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .section ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Bars Animation -->
+  <div class="bars-animation">
+    <div class="bar" style="--i:0;"></div>
+    <div class="bar" style="--i:1;"></div>
+    <div class="bar" style="--i:2;"></div>
+    <div class="bar" style="--i:3;"></div>
+    <div class="bar" style="--i:4;"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">My Portfolio</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <div class="home-info">
+      <h1>Hey, I'm Abi</h1>
+      <h2>
+        <span style="--i:1;" data-text="Youtuber">Youtuber</span>
+        <span style="--i:2;" data-text="Designer">Designer</span>
+        <span style="--i:3;" data-text="Cyber Securitist">Cyber Securitist</span>
+        <span style="--i:4;" data-text="Freelancer">Freelancer</span>
+      </h2>
+      <p>Welcome to my portfolio website! Here, you can explore my work, learn more about me, and get in touch.</p>
+
+      <div class="btn-sci">
+        <a href="#contact" class="btn">Let's Connect</a>
+        <div class="sci">
+          <a href="https://github.com/Book-hue?tab=repositories" target="_blank" title="GitHub">
+            <i class="bx bxl-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/abigail-wangechi-0090b0336/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" title="LinkedIn">
+            <i class="bx bxl-linkedin"></i>
+          </a>
+          <a href="https://www.youtube.com/@Tuttifruity" target="_blank" title="YouTube">
+            <i class="bx bxl-youtube"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="home-img">
+      <div class="img-box">
+        <div class="img-item">
+          <img src="assets/Abi2.png" alt="Abi Profile" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <img src="assets/abi-portfolio.png" alt="Abi Profile" class="about-img" />
+    <p>Hi there! I'm Abi, a student currently studying Math and computer science.</p>
+    <p>I have an interest and a passion in tech and I would love to turn ideas into beautiful creations.</p>
+    <p>I'm all about clean UI, smooth animations, and responsive design. Whether it's a portfolio or a complex dashboard, I enjoy bringing pixels to life.</p>
+    <p>What drives me or rather what makes me wake up every morning to do this work is the idea that I could create something big, something creative and something impactful that could help thousands of people out there. So it gives me determination to keep on !!🙂</p>
+        
+        
+    <p>Here is a copy of my Resume.</p>
+        <a href="assets/Resume.docx" download class="btn">Download Resume</a>
+  </section>
+
+  <! -- Interests Section -->
+  <section id="interests" class="section">
+    <h2>Interests</h2>
+     <img src="assets/Electricbrain.jpeg" alt="Pic for brain" class="about-img" />
+    <ul>
+      <li>💻 Web Development</li>
+      <li>🎨 UI/UX Design</li>
+      <li>📱 Mobile App Development</li>
+      <li>🔒 Cybersecurity</li>
+      <li>📈 Data Visualization</li>
+    </ul>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <ul>
+      <li>🌐 Portfolio Website – Responsive personal site with animations </li>
+      <li> 📱 Mobile-first Web App – Built with React & Tailwind CSS </li>
+      <li> 📊 Admin Dashboard – Data visualization with Chart.js  </li>
+       <li>          Follow me on github and linkedin to see my projects ! 😉</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Let's create something amazing together. Reach me at:</p>
+    <p>Email: <a href="mailto:wangechiabigail7@gmail.com" style="color:#a45353;">wangechiabigail7@gmail.com</a></p>
+  </section>
+
+</body>
+</html>
